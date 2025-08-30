@@ -4,6 +4,7 @@ import {  motion } from "framer-motion";
 
 const Navbarv = () =>{
     const [isOpen, setIsOpen] = useState(false);
+    
 
     const menuItems = [
         "The Whimsical Way",
@@ -13,7 +14,8 @@ const Navbarv = () =>{
         "Pricing",
     ];
 return (
-    <motion.nav initial={{ y: -100, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 0.8, ease: "easeInOut" }} className=" w-[90%] max-w-7xl backdrop-blur-lg bg-white/30 shadow-xl border border-white/40 rounded-2xl px-6 py-4 mx-auto mt-6 relative " >
+    <div className="w-[90%] max-w-7-xl mx-auto" >
+    <motion.nav initial={{ y: -100, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 0.8, ease: "easeInOut" }} className=" fixed top-0 left-1/2 transform -translate-x-1/2 w-[90%] max-w-7xl backdrop-blur-lg bg-white/30 shadow-xl border border-white/40 rounded-2xl px-6 py-4 mx-auto mt-6  " >
       <div className="flex items-center justify-between " >
 
 
@@ -86,6 +88,11 @@ return (
         )}
 
     </motion.nav>
+
+
+
+    </div>
+    
 )
 
 }

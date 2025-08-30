@@ -1,1 +1,7 @@
 @import "tailwindcss";
+
+.container {
+  width: 100vw;
+  height: 100vh;
+  background: white; /* or black if you want space effect */
+}
